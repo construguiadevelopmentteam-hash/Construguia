@@ -1,0 +1,25 @@
+Crea el modelo de datos para el modulo de "Pizarra Interactiva". Recuerda la base de datos del backend es Mysql. Te describo de que se trata este modulo.
+
+Para construguia este modulo es una pizarra donde los usuarios del portal (naturales y juridicos) pueden colgar stiker solicitando productos y servicios a la comunidad de construgia y estas solicitudes son atendidas por los usuarios de construguia juridicos y le contestan estas solicitudes a traves de notificaciones en donde al usuario solicitante le aparece en el modulo de notificaciones (panel de notificaciones) y correo electonico la respuesta de los proveedores (usuario juridicos) que disponen de los productos y servicios que el usuario coloco en la pizarra interactiva.
+
+Como funciona la logica de la pantalla interactiva:
+
+1.- Un usuario (juridico o natural) registrado en la plataforma Construgia (esto es mandatorio). apertura el modulo de la pantalla interactiva y presiona un boton con el simbolo (+) y crea una solicitud (sticker) con su solicitud. En esta solicitud agrega escribiendo un texto lo que necesita (Producto o Servicio) seleccionando estos de las tablas categorias, subcategorias y productos, indicando en un texto la cantidad y las condiciones, tambien se incluye en el sticker de solicitud el pais, la ciudad y el municipio donde necesita este servicio o producto. Debe tener este srticker un boton donde el usuario que esta creando la solictd la active o desactive. 
+
+2.- Al crear el sticker, el backend de inmediato comienza a buscar en la base de datos de las personas juridicas, y naturales quien de los usuarios registrados puede satisfacer esta demanda de productos y servicios y de manera inmediara envin un correo a estos usuarios con la solicitud del usuario, tambien le genera a todos los proveedores (personas naturales y huridicas) una notificacion que aparecera en el panel de notificaciones de los proveedores que fueron seleccionados para atender esta solicitud de la pantalla interactiva.
+
+3.- Las solicitudes hechas en la pantalla interactivas deberan almacnarse en la base de datos, respetando la integridad reerencial de toda la base de datos que se a creado para el portal Construguia. Te compartire todos los modelos de datos que se han generado e implementado.
+
+4.- Las solicitudes creadas en la pantalla interactiva, tendran estatus Creada, activa, inactiva y Cerrada, status que sera actualizada bajo demanda por el creador de la solicitud.
+
+5.- Este es el ciclo de vida de una solicitud (Sticker) en la pantalla interactiva.
+
+	a. El usuario crea la solicitud y esta se crea con status "CREADA"
+
+	b- EL usuario activa la solicitud para que se pueda ejecutar el paso 2 de este documento y pasa a estado "ACTIVA"
+
+	c.- EL usuario cuando lo desee puede colocar la solicitud en "INACTIVA" este cambio de statius genera que se envien a los proveedores seleccionados para atender a este reqierimiento un correo y notificacion de la solicitud quedo "INACTIVA", pero este estado puede volver a "ACTIVA" si el usuario lo desea.
+
+	d.- Cuando la solicitud ya no sea necesaria el usuario podra cambiar el status a "CERRADA" , este cambio de estatus genera que se envien a los proveedores seleccionados para atender a este reqierimiento un correo y notificacion de la solicitud quedo "CERRADA" y  esta solicitud no puede volver estar "ACTIVA" nuevamente.
+
+Basandote en tu conocimiento aplica a  este modelo las mejores praticas que consideres y que existan en portales exitosos y probados.

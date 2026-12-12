@@ -1,0 +1,11 @@
+Aparece la barra de filtro arriba
+
+pero al iniciar, sin filtro aparece las 5 primeras categorias por orden alfabetico.
+
+El nomnbre o logo del usuario en un cuadro y en otro frame el letras mas grandes nombre, direccio, telefonos, correo, iconos de redes sociales 
+
+y en la columna mas a la derecha 4 cuadros de publicidad con video o foto dinamica.
+
+la pantalla debe mostrar una lista donde se pida al usuario cuantos registros por pantalla (10, 20, 30) y el boton de proxima pagina, y previa pagina.
+
+Antes de cada lista de usuarios, colocar la letra del abecedario y luego las categorias de esa letra y asi hasta la Z

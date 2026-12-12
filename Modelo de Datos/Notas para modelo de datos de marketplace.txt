@@ -1,0 +1,40 @@
+Debe haber una tabla de matket place
+
+	PK
+
+		id_marketplace
+		id_actor (debe ser juridico) no acepta otro
+		id_producto (tiene FK a tabla productos)
+		fecha de creacion
+		fecha de ultima act
+		lo demas que lo calcule la IA
+
+Tabla productos inventario (tabla fuerte)
+
+	id producto
+	id_actor
+	id categoria
+	id subcategoria
+	nombre producto
+	desc producto
+	precio_dolar
+	camtidad disp
+	Estatus (DISPONIBLE, AGOTADO, INACTIVO)
+	ESTRELLAS
+	fecha de creacion
+	fecha de ult actualiza
+	lo demas lo pone la IA
+
+Tabla comentarios x productos (Debil de productos)
+
+	id producto
+        id_actor (Puede ser juridico o natural)
+	id categoria
+	id subcategoria	
+	comentario
+	fecha de creacion
+	
+
+debo darle a la IA, todo el E/R de onboard y seguridad para que cuando arme 
+este E/R sepa con que debe relacionarse
+	

@@ -1,0 +1,4 @@
+aparece una barra de filtros
+
+ordenado por categoria campo tag del registro de actor botones grandes
+con logo de empresa y al presionar aparece con barra de filtros todo su marketplace. en el boton aparecen boton de redes sociales y correo para contactar directamente

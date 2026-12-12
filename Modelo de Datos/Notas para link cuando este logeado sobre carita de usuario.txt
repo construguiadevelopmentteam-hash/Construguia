@@ -1,0 +1,29 @@
+En funcion de su rol y privilegio, aparecera una parrila de botones macro con todoas las opciones.
+
+Se deben poner validaciones para que no se haga algo antes o en el orden
+
+cada boton debe tener un numero y los botones arriba un subtitulo para que el usuario sepa de que se trata 
+
+va un boton con la configuracion de NOTIFICACIONES
+
+debe haber un boton de configuracion de FAVORITOS
+
+debe aparecer un boton para configurar noticias
+
+Dees aparecer un boton para configurar Blogs
+
+
+siempre con barra de filtros universales, el aistente virtyal y el icono flotante de la pizarra interactiva
+
+para los juridicos , debe haber por cada uno de sus afiliados, tambien roles y privilegios y cargos.
+
+en los juridicos, se conecta son sus afilados no el rif de juridico, y estos afiliados haran en el portal segun su rol. y aparecera la cara delm afiliad y el logo de la empresa. NO SE PODRA LOGEAR DIRECTO EL RIF DE EMPRESA, SE LOGUE COMO PERSONA NATURAL Y SE VALIDA SI PERTENECE A ALGUNA EMPRESA, SI ES ASI, SE LLENA UN CAMPO SOLO LECTURA EN EL LOGGIN CON EL RIF QUE ES EL NUMERO DE ACTOR
+LOS AFILIADOS A UNA EMORESA SON PERSONAS NATURALES, CON TIPO "AFILIADO" Y SU PK DEBE INCLUIR EL ID DE SU JURIDICO
+
+AL PRESIONAR LA CARITA SE DESPLIEGA MENU VERTICAL CON: Mi Perfil, Preguntas, Salir
+
+si preciona preguntas, va a la tabla de preguntas por producto y aqui solo responde el usuario de esa empresa juridica que tenga permisos de responder,
+
+Salir, se desconecta.
+
+cuando entre a mi perfiel, debe aparacer en grande foto o logo y nombre grande igual a mercado libre
